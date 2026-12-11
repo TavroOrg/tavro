@@ -23,7 +23,8 @@
     "remark-gfm": "^4.0.1"
   },
   "overrides": {
-    "dompurify": "3.4.17",
+    "cross-spawn": "7.1.2",
+    "dompurify": "3.5.0",
     "postcss-selector-parser": "6.1.6",
     "body-parser": "2.4.0",
     "hono": "4.13.16",
