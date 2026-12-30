@@ -23,7 +23,7 @@
     "remark-gfm": "^4.0.1"
   },
   "overrides": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.0",
     "postcss-selector-parser": "6.1.6",
     "body-parser": "2.4.0",
     "hono": "4.13.26",
@@ -37,7 +37,7 @@
     "browserslist": "4.29.5",
     "proxy-addr": "2.0.8",
     "zod": "4.6.7",
-    "cross-spawn": "7.1.1"
+    "cross-spawn": "7.1.2"
   },
   "devDependencies": {
     "@emnapi/core": "^1.7.1",
